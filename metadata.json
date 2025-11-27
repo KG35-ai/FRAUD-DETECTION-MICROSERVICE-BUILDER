@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI - Fraud Microservice Builder",
+  "description": "A professional-grade tool to build, test, and deploy AI-powered fraud detection microservices. Generate logic from natural language, simulate attacks with synthetic data, and export deployment-ready code.",
+  "requestFramePermissions": []
+}
